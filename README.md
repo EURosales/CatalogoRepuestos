@@ -1,6 +1,6 @@
 # Catálogo de Repuestos Automotrices
 
-Aplicación Windows Forms (.NET 10) con:
+Aplicación Windows Forms (.NET 4.8) con:
 
 - **Tabla hash** manual con encadenamiento separado, función hash FNV-1a, rehashing automático (α > 0.75) y estadísticas internas.
 - **Árbol AVL** ordenado por (categoría, nombre; número de parte como desempate), sincronizado con la tabla hash (mismo objeto `Repuesto`).
